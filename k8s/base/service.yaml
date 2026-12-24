@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: execucao
+  labels:
+    app.kubernetes.io/name: execucao
+    app.kubernetes.io/part-of: oficina-mecanica
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: execucao
+  ports:
+  - name: http
+    port: 8083
+    targetPort: http

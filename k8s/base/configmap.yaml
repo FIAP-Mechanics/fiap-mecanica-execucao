@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: execucao-config
+  labels:
+    app.kubernetes.io/name: execucao
+    app.kubernetes.io/part-of: oficina-mecanica
+data:
+  SERVER_PORT: "8083"
+  MANAGEMENT_ENDPOINT_HEALTH_GROUP_READINESS_INCLUDE: readinessState,mongo
+  CADASTRO_SERVICE_URL: http://cadastro:8081
