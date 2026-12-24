@@ -1,0 +1,13 @@
+spring:
+  rabbitmq:
+    listener:
+      simple:
+        retry:
+          initial-interval: 20ms
+          max-interval: 50ms
+app:
+  outbox:
+    intervalo: 100ms
+security:
+  jwt:
+    secret: troque-por-uma-secret-com-pelo-menos-32-caracteres
